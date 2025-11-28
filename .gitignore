@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos
+.venv/
+venv/
+
+# Streamlit cache
+.streamlit/
+
+# Carpetas grandes
+dist/
+build/
